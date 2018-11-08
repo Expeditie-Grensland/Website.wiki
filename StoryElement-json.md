@@ -21,7 +21,7 @@
   "type": "pictures",
   "pictures": [
     {
-      "file": MediaFileEmbedded,
+      "file": "d35271627838594812348217.jpg",
       "caption": "In deze foto is de gekte van de Kaukasische wildernis te zien",
     }
   ]
