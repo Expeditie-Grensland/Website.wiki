@@ -1,4 +1,4 @@
-`StoryElement`
+`BaseStoryElement`
 ```
 {
   "type": "words" | "pictures" | "location",
@@ -6,7 +6,7 @@
 }
 ```
 
-`WordsStoryElement extends StoryElement`
+`WordsStoryElement extends BaseStoryElement`
 ```
 {
   "type": "words",
@@ -15,18 +15,22 @@
 }
 ```
 
-`PicturesStoryElement extends StoryElement`
+`PicturesStoryElement extends BaseStoryElement`
 ```
 {
   "type": "pictures",
-  "file": MediaFileEmbedded,
-  "caption": "In deze foto is de gekte van de Kaukasische wildernis te zien",
+  "pictures": [
+    {
+      "file": MediaFileEmbedded,
+      "caption": "In deze foto is de gekte van de Kaukasische wildernis te zien",
+    }
+  ]
   "longitude": 1.2345,
   "latitude": 1.2345
 }
 ```
 
-`LocationStoryElement extends StoryElement`
+`LocationStoryElement extends BaseStoryElement`
 ```
 {
   "type": "location",
@@ -34,3 +38,5 @@
   "longitude": 1.2345,
   "latitude": 1.2345
 }
+
+`StoryElement = WordsLocationElement | PicturesLocationElement | LocationStoryElement`
