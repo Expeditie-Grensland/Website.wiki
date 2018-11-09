@@ -2,7 +2,10 @@
 ```
 {
   "type": "words" | "pictures" | "location",
-  "time": 1541700420
+  "personId": "d35271627838594812348217",
+  "time": 1541700420,
+  "longitude"?: 1.2345,
+  "latitude"?: 1.2345
 }
 ```
 
@@ -22,11 +25,9 @@
   "pictures": [
     {
       "file": "/media/d35271627838594812348217.jpg",
-      "caption": "In deze foto is de gekte van de Kaukasische wildernis te zien",
+      "caption": "In deze foto is de gekte van de Kaukasische wildernis te zien"
     }
   ]
-  "longitude": 1.2345,
-  "latitude": 1.2345
 }
 ```
 
@@ -34,9 +35,7 @@
 ```
 {
   "type": "location",
-  "name": "Bakoe",
-  "longitude": 1.2345,
-  "latitude": 1.2345
+  "name": "Bakoe"
 }
 
 `StoryElement = WordsLocationElement | PicturesLocationElement | LocationStoryElement`
