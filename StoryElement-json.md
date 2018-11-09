@@ -8,6 +8,7 @@
   "latitude"?: 1.2345
 }
 ```
+-> Locatie op kaart waarschijnlijk aan de hand van tijd bepalen.
 
 `WordsStoryElement extends BaseStoryElement`
 ```
