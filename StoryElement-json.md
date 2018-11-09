@@ -1,7 +1,7 @@
 `BaseStoryElement`
 ```
 {
-  "type": "words" | "gallery" | "location",
+  "type": "text" | "gallery" | "location",
   "expeditieId": "d35271627838594812348217", // Not transferred over socket
   "personId": "d35271627838594812348217",
   "time": 1541700420,
@@ -11,10 +11,10 @@
 ```
 -> Locatie op kaart waarschijnlijk aan de hand van tijd bepalen (zodat het bij de track past).
 
-`WordsStoryElement extends BaseStoryElement`
+`TextStoryElement extends BaseStoryElement`
 ```
 {
-  "type": "words",
+  "type": "text",
   "title": "Deze website",
   "text": "Jarenlang heeft de heer M.G. Meedendorp aan deze website gewerkt, maar er moet nog veel gebeuren"
 }
@@ -23,7 +23,7 @@
 `GalleryStoryElement extends BaseStoryElement`
 ```
 {
-  "type": "pictures",
+  "type": "gallery",
   "pictures": [
     {
       "file": "/media/d35271627838594812348217.jpg",
@@ -41,4 +41,4 @@
   "name": "Bakoe"
 }
 
-`StoryElement = WordsLocationElement | PicturesLocationElement | LocationStoryElement`
+`StoryElement = TextStoryElement | GalleryStoryElement | LocationStoryElement`
