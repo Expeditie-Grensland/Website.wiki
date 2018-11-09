@@ -1,7 +1,7 @@
 `BaseStoryElement`
 ```
 {
-  "type": "words" | "pictures" | "location",
+  "type": "words" | "gallery" | "location",
   "expeditieId": "d35271627838594812348217", // Not transferred over socket
   "personId": "d35271627838594812348217",
   "time": 1541700420,
@@ -20,13 +20,14 @@
 }
 ```
 
-`PicturesStoryElement extends BaseStoryElement`
+`GalleryStoryElement extends BaseStoryElement`
 ```
 {
   "type": "pictures",
   "pictures": [
     {
       "file": "/media/d35271627838594812348217.jpg",
+      "mime": "image/jpeg",
       "caption": "In deze foto is de gekte van de Kaukasische wildernis te zien"
     }
   ]
