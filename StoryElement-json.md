@@ -3,7 +3,7 @@
 {
   "type": "text" | "gallery" | "location",
   "expeditieId": "d35271627838594812348217", // Not transferred over socket
-  "personId": "d35271627838594812348217",
+  "geoNodeId": "d35271627838594812348217",
   "time": 1541700420,
   "longitude"?: 1.2345,
   "latitude"?: 1.2345
